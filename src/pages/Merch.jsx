@@ -7,7 +7,10 @@ import XmasSaleBanner from "@/components/XmasSaleBanner";
 export default function Merch() {
   const [active, setActive] = useState("All");
   const cats = ["All", ...merchCategories];
-  const filtered = active === "All" ? merch : merch.filter((m) => m.category === active);
+  const listed = active === "All" ? merch : merch.filter((m) => m.category === active);
+  const filtered = [...listed].sort(
+    (a, b) => (b.category === "Christmas") - (a.category === "Christmas")
+  );
 
   return (
     <div className="max-w-7xl mx-auto px-4 md:px-6 py-12">
