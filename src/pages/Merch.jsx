@@ -1,8 +1,15 @@
 import React, { useState } from "react";
-import { merch, merchCategories, merchBundles } from "@/data/siteData";
+import {
+  merch,
+  merchCategories,
+  merchBundles,
+  katdragonzMerch,
+  katdragonzPromo,
+} from "@/data/siteData";
 import SectionHeading from "@/components/SectionHeading";
 import MerchCard from "@/components/MerchCard";
 import XmasSaleBanner from "@/components/XmasSaleBanner";
+import CouponCode from "@/components/CouponCode";
 
 export default function Merch() {
   const [active, setActive] = useState("All");
@@ -54,6 +61,30 @@ export default function Merch() {
           </div>
         </section>
       )}
+
+      <section className="mt-16">
+        <SectionHeading
+          eyebrow="KatDragonz Collection"
+          title="Chibi Kitty goodies 🐉"
+          subtitle="Bookmarks, deskmat, candle, keychain and stickers — made with KatDragonz."
+        />
+        <CouponCode code={katdragonzPromo.code} label={katdragonzPromo.label} />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {katdragonzMerch.map((m) => (
+            <MerchCard key={m.name} item={m} />
+          ))}
+        </div>
+        <p className="text-center mt-6">
+          <a
+            href={katdragonzPromo.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-semibold text-pink-600 hover:text-pink-700 underline underline-offset-4"
+          >
+            See the full KatDragonz collection →
+          </a>
+        </p>
+      </section>
     </div>
   );
 }

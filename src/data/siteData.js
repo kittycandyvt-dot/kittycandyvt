@@ -215,6 +215,20 @@ export const xmasSale = {
   endsAt: "2027-01-01T05:00:00Z",
 };
 
+export const katdragonzPromo = {
+  code: "KITTYCANDYVT",
+  label: "10% off all purchases on KatDragonz",
+  url: "https://katdragonz.com/collections/kittycandyvt",
+};
+
+export const katdragonzMerch = [
+  { name: "\"Chibi Face\" Bookmark", category: "KatDragonz", price: "$7.99", desc: "51 × 178 mm bookmark with a tassel and glossy film — the same chibi face on both sides, ready to keep your place.", available: true, img: "https://katdragonz.com/cdn/shop/files/u9APVEdUCcZNzkflhmJUcXPeDJgWbjRxG9S5YFr5.png?v=1794500826&width=800", link: "https://katdragonz.com/products/kittycandyvt-chibi-face-bookmark-1" },
+  { name: "\"Chibi Float\" Large Deskmat", category: "KatDragonz", price: "$29.99", desc: "23.6\" × 13.8\" deskmat with the Chibi Float art — a soft, smooth surface for gaming, streaming or studying.", available: true, img: "https://katdragonz.com/cdn/shop/files/4990875046132679183_2048.jpg?v=1793039574&width=800", link: "https://katdragonz.com/products/kittycandyvt-chibi-float-large-deskmat" },
+  { name: "\"Chibi Float\" Candle", category: "KatDragonz", price: "$22.99", desc: "Apple Harvest scented candle, 9oz, wrapped in the Chibi Float art. Cozy kitty vibes for your room.", available: true, img: "https://katdragonz.com/cdn/shop/files/12775281976065571045_2048.jpg?v=1793038597&width=800", link: "https://katdragonz.com/products/kittycandyvt-chibi-float-candle" },
+  { name: "\"Chibi\" Keychain", category: "KatDragonz", price: "$15.99", desc: "Double-sided keychain with the same design on both sides, in 2\" or 3\". Clip Kitty to your keys or bag.", available: true, img: "https://katdragonz.com/cdn/shop/files/eb311beb-795e-4127-9758-7a58828ca56a.webp?v=1793038582&width=800", link: "https://katdragonz.com/products/kittycandyvt-chibi-keychain" },
+  { name: "\"Chibi\" Sticker", category: "KatDragonz", price: "$5.99", desc: "3\" × 3\" white vinyl sticker of chibi Kitty — laptops, notebooks, phone cases, wherever.", available: true, img: "https://katdragonz.com/cdn/shop/files/2816665754930133322_1200.jpg?v=1793038563&width=800", link: "https://katdragonz.com/products/kittycandyvt-chibi-sticker" },
+];
+
 export const sponsors = [
   { name: "Lovense", link: "https://lovense.com/p/KittyCandy", promo: "50% off", img: "https://pbs.twimg.com/profile_images/1679431995733192706/YgsdLTqv.jpg" },
   { name: "Drink Gamer Girl", link: "https://drinkgamergirl.com/collections/all-dgg-branded-products?ref=KITTYCANDYVT", img: "https://pbs.twimg.com/profile_images/2013735294546112512/YPFUfkzS.jpg" },
