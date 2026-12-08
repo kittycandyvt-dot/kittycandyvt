@@ -186,9 +186,34 @@ export const merch = [
   { name: "Sweet But Spicy Collection Set", category: "Collection Set", price: "$34.94", desc: "Sweet, spicy, and made for my favorite little kitties. A collection of cute collectibles and spicy surprises — perfect for your desk, wall, shelf, or wherever you want a little extra KittyCandy magic.", available: true, img: "https://img02.wooacry.com/acg/2026/08/29/ACG_1518258/a3a78d5a-2f9f-442b-9fa6-4bfcb20f4ec1.jpeg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/sweet-but-spicy-by-kitty-candy/1055344" },
   { name: "Kitty Mousepad", category: "Mousepads", price: "$18.98", desc: "Sweet. Sleek. A little bit naughty. Bring some KittyCandyVT energy to your desk with this adorable square mousepad — perfect for smooth gaming, streaming, and scrolling.", available: true, img: "https://img02.wooacry.com/rzr/2026/08/29/c569198d-6781-48f2-9f7f-0345a4b6bb1c.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kitty-mousepad-by-kitty-candy/1055310" },
   { name: "Desk Pad", category: "Mousepads", price: "$34.98", desc: "Sweeten up your setup with the KittyCandyVT Desk Pad — soft, stylish, and made to keep up with all your chaotic adventures. Perfect for gaming, streaming, studying, or making your workspace a little more you.", available: true, img: "https://img02.wooacry.com/rzr/2026/09/25/54c6b68e-41e5-464e-b37f-c7dfcb138c3b.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/desk-pad-by-kitty-candy/1193966" },
+  { name: "XMAS Photocard Holder", category: "Christmas", price: "$12.98", desc: "Need something cute and christmassy to hold your collectible photocards? Something boobalicious and in season for you. Art by @bununuchi.", available: true, img: "https://img02.wooacry.com/rzr/2026/12/08/be6749cc-5e8a-46fd-8161-137fac25aaed.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-photocard-holder-by-kitty-candy/1534958" },
+  { name: "XMAS Photocard", category: "Christmas", price: "$5.00", desc: "Your very own collectible KittyCandyVT photocard. One is released for each holiday, starting with this year's Christmas. Art by @bununuchi.", available: true, img: "https://img02.wooacry.com/wacprod/nrzr/2026/12/09/UM6d83J/6b56c400-6648-4840-8050-57f4abd344e0.png?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-photocard-by-kitty-candy/1534946" },
+  { name: "XMAS Mug", category: "Christmas", price: "$24.98", desc: "Care to share some hot coco with your favourite kitty VTuber? Art by @bununuchi.", available: true, img: "https://img02.wooacry.com/rzr/2026/12/08/9cfa194e-8df8-472a-8a9a-527ab3640209.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-mug-by-kitty-candy/1534848" },
+  { name: "XMAS Blanket", category: "Christmas", price: "$69.98", desc: "Want to cuddle under the covers together this holiday season? It's cold outside, why don't we share body heat. Art by @bununuchi.", available: true, img: "https://img02.wooacry.com/rzr/2026/12/08/07a511f7-4538-46dd-b81e-24b19f5534fe.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-blanket-by-kitty-candy/1534830" },
+  { name: "XMAS Deskmat", category: "Christmas", price: "$34.98", desc: "Get into the holiday spirit with your favourite kitty VTuber and make your setup a little more jolly. Art by @bununuchi.", available: true, img: "https://img02.wooacry.com/rzr/2026/12/08/11beb55b-a742-4d61-b084-1cceb1a6c45b.jpg?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1", link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-deskmat-by-kitty-candy/1534786" },
 ];
 
-export const merchCategories = ["Stickers", "Keychains", "Acrylic Stands", "Collection Set", "Mousepads"];
+export const merchCategories = ["Christmas", "Stickers", "Keychains", "Acrylic Stands", "Collection Set", "Mousepads"];
+
+export const merchBundles = [
+  {
+    name: "XMAS Bundle",
+    price: "$133.92",
+    compareAt: "$147.92",
+    discount: "9.5% OFF",
+    desc: "Spend the holidays with your favourite Kitty VTuber! Stock up and save on all of this year's XMAS merchandise in one set.",
+    includes: ["Photocard Holder", "Photocard", "Mug", "Blanket", "Deskmat"],
+    available: true,
+    img: "https://img02.wooacry.com/acg/2026/12/08/ACG_1518258/b0874d4c-23bd-41bd-b181-62ea6370a755.png?x-oss-process=image/auto-orient,1/format,webp/resize,s_800/interlace,1",
+    link: "https://acggoods.com/store/kittycandycollectibles/product/kittycandyvt-xmas-bundle-by-kitty-candy/1535014",
+  },
+];
+
+export const xmasSale = {
+  title: "Christmas Drop · Limited Time",
+  message: "The full XMAS collection and bundle are only available until December 31, 11:59 PM EST.",
+  endsAt: "2027-01-01T05:00:00Z",
+};
 
 export const sponsors = [
   { name: "Lovense", link: "https://lovense.com/p/KittyCandy", promo: "50% off", img: "https://pbs.twimg.com/profile_images/1679431995733192706/YgsdLTqv.jpg" },
