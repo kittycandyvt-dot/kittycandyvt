@@ -35,6 +35,13 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full">
+      {/* Holiday strip */}
+      <div className="bg-gradient-to-r from-plum-900 via-plum-800 to-plum-900 text-center px-3 py-1.5">
+        <p className="text-[11px] sm:text-xs font-semibold tracking-wide text-gold-200">
+          🎄 Happy Holidays from {site.vtuberName} · Wishing you a cozy, sparkly season 🎁
+        </p>
+      </div>
+
       <div className="bg-white/70 backdrop-blur-xl border-b border-pink-100 shadow-sm">
         <nav className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 font-display font-bold text-lg text-plum-900">

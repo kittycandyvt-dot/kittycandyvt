@@ -61,20 +61,61 @@ module.exports = {
   				border: 'hsl(var(--sidebar-border))',
   				ring: 'hsl(var(--sidebar-ring))'
   			},
-  			plum: {
-  				50: '#fdf2f7',
-  				100: '#fce7ef',
-  				200: '#fbcfe0',
-  				300: '#f9a8c5',
-  				400: '#f06c9a',
-  				500: '#e64a85',
-  				600: '#d12a6e',
-  				700: '#b01a58',
-  				800: '#8a1347',
-  				900: '#25161c',
-  				950: '#1a0f15'
+  			// Holiday palette: "pink" is now holly red, "fuchsia" is cranberry,
+  			// "plum" is evergreen. Kept under the same names so every page follows.
+  			pink: {
+  				50: '#fff2f2',
+  				100: '#ffe1e1',
+  				200: '#ffc7c7',
+  				300: '#fca5a5',
+  				400: '#f47373',
+  				500: '#d92632',
+  				600: '#b91c26',
+  				700: '#98141d',
+  				800: '#7c1319',
+  				900: '#5f1216',
+  				950: '#3a0a0d'
   			},
-  			'rose-quartz': '#fff9fb'
+  			fuchsia: {
+  				50: '#fdf3f5',
+  				100: '#fbe4e9',
+  				200: '#f7c9d3',
+  				300: '#ef9db0',
+  				400: '#e06a86',
+  				500: '#b81d3f',
+  				600: '#9a1734',
+  				700: '#7d142c',
+  				800: '#661327',
+  				900: '#4f0f1f',
+  				950: '#2e0812'
+  			},
+  			plum: {
+  				50: '#f3f9f5',
+  				100: '#e5f2ea',
+  				200: '#cbe4d5',
+  				300: '#a3cdb5',
+  				400: '#74b092',
+  				500: '#4d9073',
+  				600: '#3a735b',
+  				700: '#2f5c4a',
+  				800: '#274a3d',
+  				900: '#14301f',
+  				950: '#0b1f14'
+  			},
+  			gold: {
+  				50: '#fdf9ed',
+  				100: '#fbf0cd',
+  				200: '#f6e29b',
+  				300: '#eecd63',
+  				400: '#e3b63c',
+  				500: '#c99a2e',
+  				600: '#a87d1f',
+  				700: '#855f1b',
+  				800: '#6b4c1c',
+  				900: '#573e1b',
+  				950: '#33220a'
+  			},
+  			'rose-quartz': '#fbfdfb'
   		},
   		fontFamily: {
   			heading: ['var(--font-heading)'],

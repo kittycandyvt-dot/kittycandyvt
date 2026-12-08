@@ -2,13 +2,17 @@ import React from "react";
 import { Outlet } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Snowfall from "@/components/Snowfall";
 
 export default function Layout() {
   return (
     <div className="relative min-h-screen flex flex-col text-plum-900 overflow-hidden">
-      {/* Starry background layer */}
+      {/* Falling snow */}
+      <Snowfall />
+
+      {/* Gold twinkle layer */}
       <div className="pointer-events-none fixed inset-0 z-0" aria-hidden="true">
-        {Array.from({ length: 50 }).map((_, i) => {
+        {Array.from({ length: 26 }).map((_, i) => {
           const left = (i * 37) % 100;
           const top = (i * 53) % 100;
           const delay = (i % 7) * 0.6;
@@ -17,7 +21,7 @@ export default function Layout() {
           return (
             <span
               key={i}
-              className="absolute text-pink-300 select-none"
+              className="absolute text-gold-300 select-none"
               style={{
                 left: `${left}%`,
                 top: `${top}%`,

@@ -4,65 +4,65 @@
 
 @layer base {
   :root {
-    --background: 340 70% 97%;
-    --foreground: 330 40% 10%;
+    --background: 140 45% 98%;
+    --foreground: 155 32% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 330 40% 10%;
+    --card-foreground: 155 32% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 330 40% 10%;
-    --primary: 330 85% 48%;
+    --popover-foreground: 155 32% 12%;
+    --primary: 352 74% 44%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 330 70% 93%;
-    --secondary-foreground: 330 40% 10%;
-    --muted: 330 60% 93%;
-    --muted-foreground: 330 20% 40%;
-    --accent: 290 65% 72%;
-    --accent-foreground: 330 40% 10%;
-    --destructive: 0 84% 60%;
+    --secondary: 145 42% 93%;
+    --secondary-foreground: 155 32% 12%;
+    --muted: 145 28% 94%;
+    --muted-foreground: 155 14% 40%;
+    --accent: 43 72% 52%;
+    --accent-foreground: 155 32% 12%;
+    --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 98%;
-    --border: 330 60% 88%;
-    --input: 330 60% 88%;
-    --ring: 330 85% 48%;
-    --chart-1: 330 80% 61%;
-    --chart-2: 270 60% 70%;
-    --chart-3: 30 80% 70%;
-    --chart-4: 43 80% 75%;
-    --chart-5: 197 60% 65%;
+    --border: 145 28% 88%;
+    --input: 145 28% 88%;
+    --ring: 352 74% 44%;
+    --chart-1: 352 74% 50%;
+    --chart-2: 145 55% 35%;
+    --chart-3: 43 72% 55%;
+    --chart-4: 200 45% 55%;
+    --chart-5: 30 60% 55%;
     --radius: 1rem;
     --font-heading: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
     --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
     --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --sidebar-background: 340 60% 99%;
-    --sidebar-foreground: 330 35% 26%;
-    --sidebar-primary: 330 80% 56%;
+    --sidebar-background: 140 45% 99%;
+    --sidebar-foreground: 155 30% 26%;
+    --sidebar-primary: 352 74% 44%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 340 60% 96%;
-    --sidebar-accent-foreground: 330 35% 12%;
-    --sidebar-border: 340 50% 92%;
-    --sidebar-ring: 330 80% 56%;
+    --sidebar-accent: 145 35% 96%;
+    --sidebar-accent-foreground: 155 32% 12%;
+    --sidebar-border: 145 30% 92%;
+    --sidebar-ring: 352 74% 44%;
   }
 
   .dark {
-    --background: 330 40% 6%;
-    --foreground: 340 45% 96%;
-    --card: 330 40% 9%;
-    --card-foreground: 340 45% 96%;
-    --popover: 330 40% 9%;
-    --popover-foreground: 340 45% 96%;
-    --primary: 330 85% 58%;
+    --background: 155 35% 6%;
+    --foreground: 140 35% 96%;
+    --card: 155 30% 9%;
+    --card-foreground: 140 35% 96%;
+    --popover: 155 30% 9%;
+    --popover-foreground: 140 35% 96%;
+    --primary: 352 78% 56%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 330 40% 15%;
-    --secondary-foreground: 340 45% 96%;
-    --muted: 330 40% 15%;
-    --muted-foreground: 340 25% 68%;
-    --accent: 290 55% 35%;
-    --accent-foreground: 340 45% 96%;
+    --secondary: 155 25% 15%;
+    --secondary-foreground: 140 35% 96%;
+    --muted: 155 25% 15%;
+    --muted-foreground: 145 18% 70%;
+    --accent: 43 65% 45%;
+    --accent-foreground: 140 35% 96%;
     --destructive: 0 62% 40%;
     --destructive-foreground: 0 0% 98%;
-    --border: 330 40% 18%;
-    --input: 330 40% 18%;
-    --ring: 330 85% 58%;
+    --border: 155 25% 18%;
+    --input: 155 25% 18%;
+    --ring: 352 78% 56%;
   }
 }
 
@@ -73,11 +73,11 @@
 
   body {
     @apply text-foreground font-body;
-    background-color: #ffe0ef;
+    background-color: #f7fbf7;
     background-image:
-      radial-gradient(circle at 20% 30%, rgba(236, 72, 153, 0.28) 0%, transparent 42%),
-      radial-gradient(circle at 80% 70%, rgba(217, 70, 239, 0.22) 0%, transparent 46%),
-      radial-gradient(circle at 50% 90%, rgba(244, 114, 182, 0.3) 0%, transparent 52%);
+      radial-gradient(circle at 12% 18%, rgba(193, 31, 47, 0.12) 0%, transparent 45%),
+      radial-gradient(circle at 88% 28%, rgba(20, 83, 45, 0.14) 0%, transparent 48%),
+      radial-gradient(circle at 50% 96%, rgba(214, 173, 74, 0.18) 0%, transparent 55%);
     background-attachment: fixed;
   }
 
@@ -91,7 +91,7 @@
   input:focus-visible,
   textarea:focus-visible,
   select:focus-visible {
-    outline: 2px dashed #E64A85;
+    outline: 2px dashed #c11f2f;
     outline-offset: 2px;
   }
 
@@ -107,21 +107,26 @@
 
 @layer utilities {
   .glass {
-    background: rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.68);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.5);
   }
 
   .text-glow {
-    text-shadow: 0 0 20px rgba(247, 200, 217, 0.8);
+    text-shadow: 0 0 20px rgba(255, 214, 153, 0.85);
   }
 
   .shimmer {
-    background: linear-gradient(110deg, #ec4899 0%, #f0abfc 35%, #ec4899 70%, #f0abfc 100%);
+    background: linear-gradient(110deg, #c11f2f 0%, #e8c66a 35%, #c11f2f 70%, #e8c66a 100%);
     background-size: 200% 100%;
     animation: shimmer-slide 3s linear infinite;
   }
+}
+
+@keyframes snow-fall {
+  0% { transform: translate3d(0, -12vh, 0); }
+  100% { transform: translate3d(var(--drift, 0px), 112vh, 0); }
 }
 
 @keyframes sparkle-float {
@@ -140,8 +145,8 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.5); }
-  50% { box-shadow: 0 0 0 8px rgba(236, 72, 153, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(193, 31, 47, 0.5); }
+  50% { box-shadow: 0 0 0 8px rgba(193, 31, 47, 0); }
 }
 
 .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }

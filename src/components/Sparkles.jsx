@@ -14,7 +14,7 @@ export default function Sparkles({ count = 12, className = "" }) {
         return (
           <span
             key={i}
-            className="absolute text-pink-300"
+            className="absolute text-gold-300"
             style={{
               left: `${left}%`,
               top: `${top}%`,
