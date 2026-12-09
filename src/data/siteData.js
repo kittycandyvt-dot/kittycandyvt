@@ -77,6 +77,10 @@ export const vtuberModel = {
     { artist: "Miwayuex (Vgen)", link: "https://vgen.co/", img: "https://media.base44.com/images/public/6ab5f8664d2ba33c8d38d474/1cb445320_IMG_1570.png" },
     { artist: "Frogguclouds (Twitter)", link: "https://twitter.com/", img: "https://media.base44.com/images/public/6ab5f8664d2ba33c8d38d474/ffe71a780_Illustration_20260828.png" },
     { artist: "Minaxium (Vgen)", link: "https://vgen.co/", img: "https://media.base44.com/images/public/6ab5f8664d2ba33c8d38d474/bc391910d_Illustration_20260826.png" },
+    { artist: "Bununuchi (Vgen)", link: "https://vgen.co/Bununuchi", zoom: false, img: "https://base44.app/api/apps/6ab5f8664d2ba33c8d38d474/files/mp/public/6ab5f8664d2ba33c8d38d474/6ab3f499e51e2793cbf9bfc0033bbe95_IMG_4330.png" },
+    { artist: "Bununuchi (Vgen)", link: "https://vgen.co/Bununuchi", zoom: false, img: "https://base44.app/api/apps/6ab5f8664d2ba33c8d38d474/files/mp/public/6ab5f8664d2ba33c8d38d474/67b8cb97e7c0c06c9d34d9bc99917950_1321SemTtulo_20261101105453.png" },
+    { artist: "Miyuex (Vgen)", link: "https://vgen.co/miyuex", zoom: false, img: "https://base44.app/api/apps/6ab5f8664d2ba33c8d38d474/files/mp/public/6ab5f8664d2ba33c8d38d474/68d1d96d0e9f9e3473e27136ae6e2218_kittycandy.png" },
+    { artist: "KuritoKuncat (Vgen)", link: "https://vgen.co/KuritoKuncat", zoom: false, img: "https://base44.app/api/apps/6ab5f8664d2ba33c8d38d474/files/mp/public/6ab5f8664d2ba33c8d38d474/89056ebe74fb13696fe88ecf1cd41951_SURPRISEME.png" },
   ],
 };
 

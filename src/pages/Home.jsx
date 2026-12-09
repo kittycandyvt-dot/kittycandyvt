@@ -15,7 +15,8 @@ import TwitterFollowerCount from "@/components/TwitterFollowerCount";
 import TikTokFollowerCount from "@/components/TikTokFollowerCount";
 
 
-const heroImg = "";
+const heroImg =
+  "https://base44.app/api/apps/6ab5f8664d2ba33c8d38d474/files/mp/public/6ab5f8664d2ba33c8d38d474/6ab3f499e51e2793cbf9bfc0033bbe95_IMG_4330.png";
 
 const whatIDo = [
   { icon: "🎀", title: "VTubing", desc: "Streaming, gaming, chatting and entertainment." },

@@ -74,10 +74,10 @@ export default function VTuber() {
       <div>
         <SectionHeading eyebrow="Fanart" title="Art from lovely fans 💕" />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-          {vtuberModel.fanart.map((f) =>
-          <div key={f.artist} className="rounded-3xl bg-white border border-pink-100 overflow-hidden hover:shadow-lg transition-shadow">
+          {vtuberModel.fanart.map((f, i) =>
+          <div key={`${f.artist}-${i}`} className="rounded-3xl bg-white border border-pink-100 overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-square bg-pink-50 overflow-hidden">
-                <Image src={f.img} alt={`Fanart by ${f.artist}`} className="w-full h-full scale-150" fittingType="fit" />
+                <Image src={f.img} alt={`Fanart by ${f.artist}`} className={`w-full h-full ${f.zoom === false ? "" : "scale-150"}`} fittingType="fit" />
               </div>
               <div className="p-3 text-center">
                 <a href={f.link} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-pink-500 hover:underline">{f.artist}</a>
