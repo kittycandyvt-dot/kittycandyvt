@@ -34,13 +34,20 @@ export default function CommissionGallery() {
             key={`${work.title}-${work.type}-${i}`}
             className="group glass rounded-3xl overflow-hidden border border-pink-100 hover:shadow-xl transition-shadow"
           >
-            {work.img ? (
-              <Image src={work.img} alt={work.title || work.client} className="w-full aspect-[4/3]" />
-            ) : (
-              <div className="w-full aspect-[4/3] bg-gradient-to-br from-pink-100 via-pink-50 to-fuchsia-100 grid place-items-center">
-                <Mic className="text-pink-300" size={40} />
-              </div>
-            )}
+            <div className="w-full aspect-[4/3] overflow-hidden bg-pink-50">
+              {work.img ? (
+                <Image
+                  src={work.img}
+                  alt={work.title || work.client}
+                  className="w-full h-full object-cover"
+                  fittingType="fill"
+                />
+              ) : (
+                <div className="w-full h-full bg-gradient-to-br from-pink-100 via-pink-50 to-fuchsia-100 grid place-items-center">
+                  <Mic className="text-pink-300" size={40} />
+                </div>
+              )}
+            </div>
             <div className="p-5">
               <span className="text-xs font-semibold text-pink-500 uppercase tracking-wide">{work.type}</span>
               <h3 className="font-display text-lg font-bold text-plum-900 mt-1">{work.title || work.client}</h3>

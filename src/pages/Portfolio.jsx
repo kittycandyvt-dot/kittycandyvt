@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { portfolio, portfolioCategories } from "@/data/siteData";
 import SectionHeading from "@/components/SectionHeading";
+import { Image } from "@/components/ui/image";
 import { ExternalLink } from "lucide-react";
 
 export default function Portfolio() {
@@ -45,7 +46,18 @@ export default function Portfolio() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {filtered.map((p) => (
           <div key={p.name} className="group rounded-3xl bg-white border border-pink-100 overflow-hidden hover:shadow-xl transition-shadow">
-            <div className="aspect-video bg-gradient-to-br from-pink-100 to-fuchsia-100 grid place-items-center text-4xl">🎙️</div>
+            <div className="w-full aspect-[4/3] overflow-hidden bg-gradient-to-br from-pink-100 to-fuchsia-100 grid place-items-center">
+              {p.img ? (
+                <Image
+                  src={p.img}
+                  alt={p.name}
+                  className="w-full h-full object-cover"
+                  fittingType="fill"
+                />
+              ) : (
+                <span className="text-4xl">🎙️</span>
+              )}
+            </div>
             <div className="p-5">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-xs font-semibold text-pink-500 uppercase tracking-wide">{p.category}</span>
