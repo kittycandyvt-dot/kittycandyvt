@@ -134,6 +134,9 @@ export const commissionWorkTypes = [
 ];
 
 export const commissionWork = [
+  { title: "", client: "@realhoddee", type: "Animation", desc: "Finished commission — view the full post on X.", link: "https://x.com/realhoddee/status/2129709713088799023", img: "https://pbs.twimg.com/amplify_video_thumb/2129699611178606592/img/ceLSalglnhyDgMEP.jpg?name=small" },
+  { title: "", client: "@realhoddee", type: "Animation", desc: "Finished commission — view the full post on X.", link: "https://x.com/realhoddee/status/2124357757553811857", img: "https://pbs.twimg.com/amplify_video_thumb/2124357738381639680/img/pE4ZOeJvyBjGz6b7.jpg?name=small" },
+  { title: "", client: "@realhoddee", type: "Animation", desc: "Finished commission — view the full post on X.", link: "https://x.com/realhoddee/status/2122804471524659510", img: "https://pbs.twimg.com/amplify_video_thumb/2122799763191955456/img/sDA1LPCGN4Jjn6Dp.jpg?name=small" },
   { title: "", client: "@SpicyKittyVA", type: "Animation", desc: "Finished NSFW animation commission — watch the full clip on X.", link: "https://x.com/spicykittyva/status/2089519102566060074", img: "https://pbs.twimg.com/amplify_video_thumb/2089518849855037440/img/pA_vcuPVI0V365Wf.jpg?name=small" },
   { title: "", client: "@realhoddee", type: "Other", desc: "Finished commission — view the full post on X.", link: "https://x.com/realhoddee/status/2113009931729162574", img: "https://pbs.twimg.com/amplify_video_thumb/2112993935731621888/img/KgAxS6aBYpZ68GR1.jpg?name=small" },
   { title: "", client: "@realhoddee", type: "Other", desc: "Finished commission — view the full post on X.", link: "https://x.com/realhoddee/status/2117776340745355370", img: "https://pbs.twimg.com/amplify_video_thumb/2117267023830941696/img/VinUTeeq-niJ-JfZ.jpg?name=small" },
