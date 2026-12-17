@@ -13,6 +13,7 @@ import YouTubeVideos from "@/components/YouTubeVideos";
 import TwitchFollowerCount from "@/components/TwitchFollowerCount";
 import TwitterFollowerCount from "@/components/TwitterFollowerCount";
 import TikTokFollowerCount from "@/components/TikTokFollowerCount";
+import ReviewList from "@/components/ReviewList";
 
 
 const heroImg =
@@ -205,6 +206,18 @@ export default function Home() {
               </a>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* CLIENT REVIEWS */}
+      <section className="py-16 px-4 md:px-6">
+        <div className="max-w-5xl mx-auto">
+          <SectionHeading
+            eyebrow="Client Reviews"
+            title="Kind words from clients"
+            subtitle="What people say after working with me 💕"
+          />
+          <ReviewList />
         </div>
       </section>
 
