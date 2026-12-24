@@ -2,7 +2,7 @@ import { secrets } from 'base44:runtime';
 
 const CACHE_MS = 5 * 60 * 1000;
 const API = 'https://www.patreon.com/api/oauth2/v2';
-const POST_FIELDS = 'title,content,teaser_text,published_at,url,is_paid';
+const POST_FIELDS = 'title,content,published_at,url,is_paid';
 
 let cache: { at: number; data: any } | null = null;
 
@@ -104,8 +104,10 @@ export default async function (req: Request): Promise<Response> {
       configured: true,
       post: {
         title: (attrs.title || 'New audio on Patreon').trim(),
-        excerpt: toExcerpt(attrs.teaser_text || attrs.content || ''),
-        url: attrs.url || 'https://www.patreon.com/c/SpicyKittyxxVA',
+        excerpt: toExcerpt(attrs.content || ''),
+        url: attrs.url
+          ? (attrs.url.startsWith('http') ? attrs.url : `https://www.patreon.com${attrs.url}`)
+          : 'https://www.patreon.com/c/SpicyKittyxxVA',
         publishedAt: attrs.published_at || null,
         isPaid: Boolean(attrs.is_paid),
         imageUrl: firstImage(attrs.content || ''),
