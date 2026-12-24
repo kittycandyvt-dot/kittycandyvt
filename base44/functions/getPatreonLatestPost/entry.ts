@@ -1,6 +1,6 @@
 import { secrets } from 'base44:runtime';
 
-const CACHE_MS = 5 * 60 * 1000;
+const CACHE_MS = 60 * 1000;
 const API = 'https://www.patreon.com/api/oauth2/v2';
 const POST_FIELDS = 'title,content,published_at,url,is_paid';
 
@@ -40,7 +40,7 @@ async function patreonGet(path: string, token: string) {
 
 function postsPath(campaignId: string) {
   return `/campaigns/${encodeURIComponent(campaignId)}/posts` +
-    `?fields%5Bpost%5D=${POST_FIELDS}&sort=-published_at&page%5Bcount%5D=1`;
+    `?fields%5Bpost%5D=${POST_FIELDS}&page%5Bcount%5D=10`;
 }
 
 async function findCampaignId(token: string) {
@@ -72,7 +72,12 @@ async function latestPost(token: string, campaignId: string) {
   }
 
   const json = await res.json();
-  return json?.data?.[0] || null;
+  const posts = (json?.data || []).slice().sort((a: any, b: any) => {
+    const at = new Date(a?.attributes?.published_at || 0).getTime();
+    const bt = new Date(b?.attributes?.published_at || 0).getTime();
+    return bt - at;
+  });
+  return posts[0] || null;
 }
 
 export default async function (req: Request): Promise<Response> {
