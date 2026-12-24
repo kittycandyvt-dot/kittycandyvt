@@ -1,6 +1,9 @@
 import { secrets } from 'base44:runtime';
 
 const CACHE_MS = 5 * 60 * 1000;
+const API = 'https://www.patreon.com/api/oauth2/v2';
+const POST_FIELDS = 'title,content,teaser_text,published_at,url,is_paid';
+
 let cache: { at: number; data: any } | null = null;
 
 function toText(html: string) {
@@ -28,6 +31,50 @@ function firstImage(html: string) {
   return match ? match[1] : null;
 }
 
+async function patreonGet(path: string, token: string) {
+  return fetch(`${API}${path}`, {
+    headers: { Authorization: `Bearer ${token}` },
+    signal: AbortSignal.timeout(10000),
+  });
+}
+
+function postsPath(campaignId: string) {
+  return `/campaigns/${encodeURIComponent(campaignId)}/posts` +
+    `?fields%5Bpost%5D=${POST_FIELDS}&sort=-published_at&page%5Bcount%5D=1`;
+}
+
+async function findCampaignId(token: string) {
+  const res = await patreonGet('/campaigns?fields%5Bcampaign%5D=vanity,creation_name&page%5Bcount%5D=10', token);
+  if (!res.ok) {
+    const body = await res.text();
+    console.log('Patreon campaigns lookup failed', res.status, body.slice(0, 300));
+    return null;
+  }
+  const json = await res.json();
+  const first = json?.data?.[0];
+  return first?.id || null;
+}
+
+async function latestPost(token: string, campaignId: string) {
+  let res = await patreonGet(postsPath(campaignId), token);
+
+  if (!res.ok) {
+    const resolved = await findCampaignId(token);
+    if (resolved && resolved !== campaignId) {
+      res = await patreonGet(postsPath(resolved), token);
+    }
+  }
+
+  if (!res.ok) {
+    const body = await res.text();
+    console.log('Patreon API error', res.status, body.slice(0, 300));
+    return null;
+  }
+
+  const json = await res.json();
+  return json?.data?.[0] || null;
+}
+
 export default async function (req: Request): Promise<Response> {
   try {
     if (cache && Date.now() - cache.at < CACHE_MS) {
@@ -43,25 +90,11 @@ export default async function (req: Request): Promise<Response> {
       token = '';
     }
 
-    if (!token || !campaignId) {
+    if (!token) {
       return Response.json({ configured: false, post: null });
     }
 
-    const url =
-      `https://www.patreon.com/api/oauth2/v2/campaigns/${encodeURIComponent(campaignId)}/posts` +
-      '?fields%5Bpost%5D=title,content,teaser_text,published_at,url,is_paid&sort=-published_at&page%5Bcount%5D=1';
-
-    const res = await fetch(url, {
-      headers: { Authorization: `Bearer ${token}` },
-      signal: AbortSignal.timeout(10000),
-    });
-
-    if (!res.ok) {
-      return Response.json({ configured: true, post: null });
-    }
-
-    const json = await res.json();
-    const item = json?.data?.[0];
+    const item = await latestPost(token, campaignId);
     if (!item) {
       return Response.json({ configured: true, post: null });
     }
