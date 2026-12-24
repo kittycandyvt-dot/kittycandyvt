@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { spicyVoiceDemos, spicyIntro } from "@/data/siteData";
 import AgeGate from "@/components/AgeGate";
 import AudioPlayer from "@/components/AudioPlayer";
+import FeaturedPatreonPost from "@/components/FeaturedPatreonPost";
 import { Flame, ArrowLeft, Lock, Heart, Sparkles } from "lucide-react";
 
 const spicyCategories = [
@@ -166,6 +167,9 @@ export default function SpicyVoiceActing() {
             </div>
           </div>
         </div>
+
+        {/* Latest Patreon audio */}
+        <FeaturedPatreonPost />
 
         {/* Category filter */}
         <div className="flex flex-wrap gap-2 justify-center mb-8">
