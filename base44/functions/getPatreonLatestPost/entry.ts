@@ -40,7 +40,7 @@ async function patreonGet(path: string, token: string) {
 
 function postsPath(campaignId: string) {
   return `/campaigns/${encodeURIComponent(campaignId)}/posts` +
-    `?fields%5Bpost%5D=${POST_FIELDS}&page%5Bcount%5D=10`;
+    `?fields%5Bpost%5D=${POST_FIELDS}&page%5Bcount%5D=100`;
 }
 
 async function findCampaignId(token: string) {
