@@ -76,6 +76,9 @@ export default function SpicyVoiceActing() {
           </div>
         </div>
 
+        {/* Latest Patreon audio */}
+        <FeaturedPatreonPost />
+
         {/* Support / Exclusive Content */}
         <div className="mb-12 rounded-3xl border border-pink-900/30 bg-gradient-to-br from-[#180914]/90 to-[#10060f]/90 backdrop-blur-xl p-6 md:p-8 text-center relative overflow-hidden">
 
@@ -167,9 +170,6 @@ export default function SpicyVoiceActing() {
             </div>
           </div>
         </div>
-
-        {/* Latest Patreon audio */}
-        <FeaturedPatreonPost />
 
         {/* Category filter */}
         <div className="flex flex-wrap gap-2 justify-center mb-8">
