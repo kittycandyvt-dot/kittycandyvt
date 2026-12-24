@@ -48,6 +48,9 @@ export default function SpicyVoiceActing() {
           Back to Voice Acting
         </Link>
 
+        {/* Latest Patreon audio */}
+        <FeaturedPatreonPost />
+
         {/* Hero */}
         <div className="mb-10 rounded-3xl bg-gradient-to-br from-red-600/20 to-pink-700/20 border border-red-900/30 p-8 md:p-12 text-center relative overflow-hidden">
 
@@ -75,9 +78,6 @@ export default function SpicyVoiceActing() {
 
           </div>
         </div>
-
-        {/* Latest Patreon audio */}
-        <FeaturedPatreonPost />
 
         {/* Support / Exclusive Content */}
         <div className="mb-12 rounded-3xl border border-pink-900/30 bg-gradient-to-br from-[#180914]/90 to-[#10060f]/90 backdrop-blur-xl p-6 md:p-8 text-center relative overflow-hidden">
